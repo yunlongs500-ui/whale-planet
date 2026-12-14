@@ -1,0 +1,152 @@
+鲸鱼星球  |  作品署名与资料来源
+
+鲸鱼星球是面向家庭的免费、非商业海洋科普网站。感谢模型创作者、科研团队和数据发布者。列出原作与资料来源不代表相关个人或机构参与、推荐或认可本站。
+
+一、三维鲸豚
+
+94 种鲸豚中，90 种由鲸鱼星球依据物种资料作教学复原，另 4 种使用下列原作。本站对这四种模型调整了朝向、局部造型和表面材质，重新制作骨骼与游动动画，并压缩模型及贴图以便网页加载。每种的外形与泳姿展示一个示意个体，不适合用作科学测量。
+
+座头鲸  |  Humpback Whale
+原作  Bohdan Lvov
+https://sketchfab.com/3d-models/humpback-whale-7984cdf86d6946ca8e13f94a5ad5b33c
+许可  CC BY 4.0（署名）
+https://creativecommons.org/licenses/by/4.0/
+本站细修了吻端、喉腹褶、胸鳍前缘和尾叶边缘。
+
+南露脊鲸  |  Model 55A - Southern Right Whale
+原作  DigitalLife3D
+https://sketchfab.com/3d-models/model-55a-southern-right-whale-3bddfdfafc6c43758df9b94bc9e0fe9e
+许可  CC BY-NC 4.0（署名、非商业性使用）
+https://creativecommons.org/licenses/by-nc/4.0/
+本站调整了头部胼胝、眼周和鲸须表面。
+
+港湾鼠海豚  |  Model 75A - Harbor Porpoise
+原作  DigitalLife3D
+https://sketchfab.com/3d-models/model-75a-harbor-porpoise-eb02e57f17d741329a66844a3a8d2094
+许可  CC BY-NC 4.0（署名、非商业性使用）
+https://creativecommons.org/licenses/by-nc/4.0/
+原型为 Freja。原作团队包括三维艺术家 Johnson Martin，合作研究者 Peter Madsen 和 Fredrik Christensen。丹麦 Fjord & Bælt 提供拍摄条件。
+本站细修了背鳍前缘、嘴角和眼窝。
+
+瓶鼻海豚  |  Model 61A - Bottlenose Dolphin
+原作  DigitalLife3D
+https://sketchfab.com/3d-models/model-61a-bottlenose-dolphin-2ec20f15b08c4c2fb16e4df5d837b893
+许可  CC BY-NC 4.0（署名、非商业性使用）
+https://creativecommons.org/licenses/by-nc/4.0/
+三维艺术家 Johnson Martin 和 Robert Gutierrez 根据洪都拉斯 Roatan Institute for Marine Sciences 提供的照片与资料，复原了名叫 Poli 的瓶鼻海豚。
+本站细修了额隆与喙的交界、唇缘、呼吸孔和眼部。
+
+Digital Life 项目使用说明
+https://digitallife3d.org/3d-model
+
+以上许可分别适用于对应原作。转载或再次改编时请保留作者署名、作品链接、许可链接和既有改动说明，并注明自己的改动。带 NC 标识的原作仅许可非商业方式使用，商业使用需另获授权。上述许可不延伸到整站其他内容。
+
+二、海洋录音
+
+Courtesy: National Oceanic and Atmospheric Administration.
+感谢美国国家海洋和大气管理局（NOAA）及其科研团队。本站按 NOAA 公开发布的文件播放以下 24 段录音。部分文件在发布前已变速或滤波，请以物种卡片中的速度说明为准。
+
+NOAA Fisheries 资料使用说明
+https://www.fisheries.noaa.gov/national/about-us/website-policies-and-disclaimers
+
+东北渔业科学中心  |  15 段
+NOAA Fisheries, Northeast Fisheries Science Center, Passive Acoustics Branch. 2023.
+Mammals: Sounds in the Ocean
+https://www.fisheries.noaa.gov/national/science-data/sounds-ocean-mammals
+逐项署名依据 NOAA 官方录音引文表
+https://www.fisheries.noaa.gov/s3/2023-06/SoundsPageCitations-2023-0.pdf
+
+长须鲸  |  Fin Whale
+Baph-song-NOAA-PAGroup-05-x5speed-fin-clip.mp3
+
+座头鲸  |  Humpback Whale
+Meno-song-NOAA-PAGroup-13-humpback-clip.mp3
+
+小须鲸  |  Minke Whale
+Baac-pulsetrains-NOAA-PAGroup-25-minke-clip.mp3
+
+北大西洋露脊鲸  |  North Atlantic Right Whale 1
+Eugl-upcall-NOAA-PAGroup-01-right-clip-1.mp3
+
+塞鲸  |  Sei Whale
+Babo-downsweep-NOAA-PAGroup-06-x2speed-sei-whale-clip.mp3
+
+大西洋斑海豚  |  Atlantic Spotted Dolphin
+Stfr-Multisound-NOAA-PAGroup-01-atlantic-spotted-dolphin-clip.mp3
+
+大西洋斑纹海豚  |  Atlantic White-sided Dolphin
+Laac-whistles-NOAA-PAGroup-01-atlantic-white-sided-dolphin-clip.mp3
+
+瓶鼻海豚  |  Bottlenose Dolphin
+Tutr-multisound-NOAA-PAGroup-03-bottlenose-dolphin-clip.mp3
+
+柯氏喙鲸  |  Cuvier’s Beaked Whale
+Zica-clicks-NOAA-PAGroup-01-0.3x-HPF12kHz-cuviers-clip.mp3
+
+里氏海豚  |  Risso’s Dolphin
+Grgr-clicks-NOAA-PAGroup-08-rissos-dolphin-clip.mp3
+
+真海豚  |  Short-beaked Common Dolphin
+Dede-whistles-NOAA-PAGroup-01-short-beaked-common-dolphin-clip.mp3
+
+抹香鲸  |  Sperm Whale
+Phma-clicks-NOAA-PAGroup-01-sperm-clip.mp3
+
+条纹原海豚  |  Striped Dolphin
+Stco-Multisound-NOAA-PAGroup-01-striped-dolphin-clip.mp3
+
+特氏中喙鲸  |  True’s Beaked Whale
+Memi-Multisound-NOAA-PAGroup-01-x0.25speed-trues-beaked-whale-clip.mp3
+
+白喙斑纹海豚  |  White-beaked Dolphin
+Laal-multisound-NOAA-PAGroup-01-white-beaked-dolphin-clip.mp3
+
+阿拉斯加渔业科学中心  |  7 段
+NOAA Fisheries, Alaska Fisheries Science Center. Acoustic Studies of Marine Mammals in Alaska.
+https://apps-afsc.fisheries.noaa.gov/Audio/Alaska-Marine-Mammal-Acoustic-Studies/index.html
+
+蓝鲸  |  npacblue24s10x.mp3
+灰鲸  |  gray-whale-pops.mp3
+弓头鲸  |  bowhead-song.mp3
+虎鲸  |  killer-whale-1.mp3
+白鲸  |  cook-inlet-beluga-sample-clip.mp3
+港湾鼠海豚  |  harbor-porpoise.mp3
+太平洋斑纹海豚  |  pacwhsidolphin.mp3
+
+蓝鲸的变速说明另参考 NOAA Pacific Marine Environmental Laboratory
+https://pmel.noaa.gov/acoustics/whales/sounds/sounds_nepblue.html
+
+北太平洋露脊鲸  |  1 段
+NOAA Fisheries, Alaska Fisheries Science Center. 2019. First Recording of North Pacific Right Whale Song.
+gs2-tp-northpacificrightwhale.mp3
+https://www.fisheries.noaa.gov/feature-story/first-recording-north-pacific-right-whale-song
+
+莱斯鲸  |  1 段
+NOAA Fisheries. 2023. Listening to the Sounds of the Gulf.
+RicesWhale_LongMoan_DC07_20131220_071638_bp100-155Hz_N24_Fs2500_fft1000.mp3
+https://www.fisheries.noaa.gov/science-blog/listening-sounds-gulf
+
+三、地球底图和水域
+
+地球日间底图
+Blue Marble: Next Generation，2004 年 7 月合成影像。
+Reto Stöckli, NASA Earth Observatory, NASA Goddard Space Flight Center.
+https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-topography/
+
+地形与海底深度
+Jesse Allen, NASA Earth Observatory.
+数据来自英国海洋数据中心（British Oceanographic Data Centre）制作的大洋水深总图（GEBCO）。
+https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/topography-bathymetry-maps/
+https://www.gebco.net/data-products/gridded-bathymetry/terms-of-use
+NASA 图像和媒体使用说明
+https://www.nasa.gov/nasa-brand-center/images-and-media/
+
+海陆掩模与点位核对
+Made with Natural Earth. 陆地、小岛、南极冰架、河流和湖泊数据。
+https://www.naturalearthdata.com/
+内陆水域位置另以 ESA WorldCover 2021 v200 水体分类核对。
+© ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021).
+https://esa-worldcover.org/en/data-access
+https://creativecommons.org/licenses/by/4.0/
+
+本站调整了底图色彩、明暗与显示分辨率。海底起伏、洋流和鲸豚分布均为教学示意，不可用于航海或海上安全决策。图中标记是代表水域或历史记录，不能用来定位野生动物。各水域、洋流及物种资料的来源链接见对应卡片。
